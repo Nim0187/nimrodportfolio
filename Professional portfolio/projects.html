@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by Nimrod G. Dela Cruz - Web Development Portfolio.">
+  <title>NGDC | Projects</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- Matrix Rain Canvas -->
+<canvas id="matrixCanvas" style="position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:0.18;"></canvas>
+<!-- Page Transition Overlay -->
+<div id="pageTransitionOverlay" style="position:fixed;inset:0;z-index:9000;background:#0a0a0f;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1rem;transition:opacity 0.6s ease,visibility 0.6s ease;">
+  <div style="font-family:'Space Mono',monospace;font-size:0.7rem;letter-spacing:0.25em;color:#5b5ef4;text-transform:uppercase;animation:blink-bar 0.6s step-end infinite;">LOADING...</div>
+  <div style="width:180px;height:2px;background:#16161f;overflow:hidden;">
+    <div id="transitionBar" style="height:100%;background:linear-gradient(90deg,#5b5ef4,#a78bfa);width:0%;transition:width 0.5s ease;"></div>
+  </div>
+</div>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<nav>
+  <a href="index.html" class="nav-logo">N<span>G</span>DC</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html"  class="active">Projects</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="Professional_Resume.pdf" download class="nav-cta">&#8595; Resume</a>
+</nav>
+<div class="page-header">
+  <div class="page-header-grid"></div>
+  <div class="page-tag cyber-corrupt">Work</div>
+  <h1 class="page-title cyber-chroma" id="projectsScramble">Featured Projects</h1>
+  <p class="page-desc" id="projectsTypewriter" data-text="Websites and tools I've built throughout my academic journey.">Websites and tools I've built throughout my academic journey.</p>
+</div>
+<main>
+  <div class="projects-grid">
+    <div class="project-card reveal">
+      <div class="project-num">01 / FEATURED</div>
+      <div class="project-name cyber-decode">Responsive Portfolio Website</div>
+      <p class="project-desc">A fully responsive personal portfolio built from scratch using semantic HTML5, modern CSS3, and vanilla JavaScript. Features smooth scrolling, mobile-first layout, and custom animations.</p>
+      <div class="project-tags"><span class="project-tag">HTML5</span><span class="project-tag">CSS3</span><span class="project-tag">JavaScript</span><span class="project-tag">Responsive</span></div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-num">02 / WEB APP</div>
+      <div class="project-name cyber-decode">Dynamic Web Application</div>
+      <p class="project-desc">A dynamic web application developed as a final output for the Dynamic Web Applications course. Features user interaction, form validation, and DOM manipulation with clean responsive design.</p>
+      <div class="project-tags"><span class="project-tag">HTML</span><span class="project-tag">CSS</span><span class="project-tag">JavaScript</span><span class="project-tag">DOM API</span></div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-num">03 / AUTOMATION</div>
+      <div class="project-name cyber-decode">Python Task Automation Scripts</div>
+      <p class="project-desc">A collection of Python scripts built to automate repetitive manual tasks. Demonstrates scripting fundamentals, file handling, and practical problem-solving.</p>
+      <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">Automation</span><span class="project-tag">Scripting</span></div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-num">04 / DATABASE</div>
+      <div class="project-name cyber-decode">Structured Database System</div>
+      <p class="project-desc">Designed and implemented a structured database to organize previously disorganized data sets. Includes proper table relationships, queries, and a basic front-end interface.</p>
+      <div class="project-tags"><span class="project-tag">SQL</span><span class="project-tag">Database Design</span><span class="project-tag">HTML</span><span class="project-tag">PHP</span></div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-num">05 / HTML</div>
+      <div class="project-name cyber-decode">Hotel & Resort Booking Site</div>
+      <p class="project-desc">Developed a fully functional hotel and resort booking website featuring room browsing, reservation forms, and an elegant responsive layout. Built with semantic HTML and styled for a premium hospitality experience.</p>
+      <div class="project-tags"><span class="project-tag">HTML</span><span class="project-tag">CSS</span><span class="project-tag">JavaScript</span><span class="project-tag">Responsive</span></div>
+      <div class="project-links">
+        <a href="https://spahotelresortbooking.netlify.app" target="_blank" rel="noopener" class="project-link" onclick="window.open('https://spahotelresortbooking.netlify.app','_blank');return false;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12,8 12,12 14,14"/></svg>Live Demo</a>
+      </div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-num">06 / HTML</div>
+      <div class="project-name cyber-decode">KapeLOKAL</div>
+      <p class="project-desc">A self-made and improvised evolution of a previous school project. Redesigned and rebuilt from the ground up with improved UI, structure, and functionality — now live as a fully deployed website.</p>
+      <div class="project-tags"><span class="project-tag">HTML</span><span class="project-tag">CSS</span><span class="project-tag">JavaScript</span><span class="project-tag">Responsive</span></div>
+      <div class="project-links">
+        <a href="https://kapelokal.netlify.app" target="_blank" rel="noopener" class="project-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12,8 12,12 14,14"/></svg>Live Demo</a>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="footer-divider-line" id="footerLine"></div>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo">N<span>G</span>DC</a>
+      <p class="footer-bio">Front End Developer passionate about building intuitive, responsive, and visually appealing web interfaces. Based in San Fernando, Pampanga.</p>
+      <div class="footer-social">
+        <a href="https://github.com/Nim0187" target="_blank" rel="noopener" class="footer-social-link" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/nimrod-dela-cruz-1b3584328" target="_blank" rel="noopener" class="footer-social-link" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="#" class="footer-social-link email-icon-link" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Quick Links</div>
+      <ul class="footer-nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Get In Touch</div>
+      <div class="footer-contact-list">
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l.81-.81a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>+63 999 444 5472</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span><a href="#" class="footer-email-link">nimroddelacruz2003&#64;gmail.com</a></span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>San Fernando, Pampanga, Philippines</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><polyline points="8,21 12,17 16,21"/></svg>
+          <span>Holy Angel University &#8212; BSIT Web Dev</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">&#169; 2026 <span>Nimrod G. Dela Cruz</span> &#8212; All Rights Reserved</div>
+    <a href="#" class="back-top">&#8593; Back to Top</a>
+  </div>
+</footer>
+
+<button id="darkToggle" title="Toggle light/dark mode"></button>
+<script>
+  // ---- Custom Cursor ----
+  var cursor = document.getElementById('cursor');
+  var ring = document.getElementById('cursorRing');
+  var mx = 0, my = 0, rx = 0, ry = 0;
+  document.addEventListener('mousemove', function(e) {
+    mx = e.clientX; my = e.clientY;
+    cursor.style.left = mx + 'px'; cursor.style.top = my + 'px';
+  });
+  function animRing() {
+    rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12;
+    ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
+    requestAnimationFrame(animRing);
+  }
+  animRing();
+
+  // ---- Scroll Reveal ----
+  var reveals = document.querySelectorAll('.reveal');
+  var revealObs = new IntersectionObserver(function(entries) {
+    entries.forEach(function(e) { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.12 });
+  reveals.forEach(function(el) { revealObs.observe(el); });
+
+  // ---- Footer Scroll Animation ----
+  (function() {
+    var footer = document.querySelector('footer');
+    var line = document.getElementById('footerLine');
+    var cols = document.querySelectorAll('.footer-grid > div');
+    var bottom = document.querySelector('.footer-bottom');
+    var triggered = false;
+    function animateFooter() {
+      if (triggered) return;
+      var rect = footer.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 60) {
+        triggered = true;
+        if (line) line.classList.add('footer-visible');
+        cols.forEach(function(col) { col.classList.add('footer-visible'); });
+        if (bottom) setTimeout(function() { bottom.classList.add('footer-visible'); }, 400);
+      }
+    }
+    window.addEventListener('scroll', animateFooter, { passive: true });
+    animateFooter();
+  })();
+
+  // ---- Email Fix ----
+  (function() {
+    var u = 'nimroddelacruz2003'; var d = 'gmail' + '.' + 'com';
+    var mailto = 'https://mail.google.com/mail/?view=cm&to=' + u + '@' + d;
+    var display = u + '@' + d;
+    document.querySelectorAll('#emailLink, .email-link, .footer-email-link').forEach(function(el) {
+      el.href = mailto; el.textContent = display;
+    });
+    document.querySelectorAll('.email-icon-link').forEach(function(el) { el.href = 'https://mail.google.com/mail/?view=cm&to=nimroddelacruz2003@gmail.com'; el.target = '_blank'; el.rel = 'noopener'; });
+    document.querySelectorAll('#emailLink, .email-link, .footer-email-link').forEach(function(el) { el.target = '_blank'; el.rel = 'noopener'; });
+  })();
+
+  // ---- Dark / Light Toggle ----
+  var dark = true;
+  var toggleBtn = document.getElementById('darkToggle');
+  toggleBtn.innerHTML = '&#9728;';
+  toggleBtn.addEventListener('click', function() {
+    dark = !dark;
+    var r = document.documentElement.style;
+    if (!dark) {
+      r.setProperty('--bg','#f4f4f8'); r.setProperty('--bg2','#ebebf3');
+      r.setProperty('--surface','#e2e2ee'); r.setProperty('--border','#c8c8de');
+      r.setProperty('--text','#1a1a2e'); r.setProperty('--muted','#6060a0');
+      toggleBtn.innerHTML = '&#127769;';
+    } else {
+      r.setProperty('--bg','#0a0a0f'); r.setProperty('--bg2','#111118');
+      r.setProperty('--surface','#16161f'); r.setProperty('--border','#252535');
+      r.setProperty('--text','#e8e8f0'); r.setProperty('--muted','#7070a0');
+      toggleBtn.innerHTML = '&#9728;';
+    }
+  });
+
+  // ================================================================
+  // 1. MATRIX RAIN
+  // ================================================================
+  (function() {
+    var canvas = document.getElementById('matrixCanvas');
+    if (!canvas) return;
+    var ctx = canvas.getContext('2d');
+    var chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%^&*()アイウエオカキクケコサシスセソ';
+    var fontSize = 13; var columns, drops;
+    function resize() {
+      canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+      columns = Math.floor(canvas.width / fontSize); drops = [];
+      for (var i = 0; i < columns; i++) drops[i] = Math.random() * -canvas.height / fontSize;
+    }
+    resize(); window.addEventListener('resize', resize);
+    function draw() {
+      ctx.fillStyle = 'rgba(10,10,15,0.045)'; ctx.fillRect(0, 0, canvas.width, canvas.height);
+      for (var i = 0; i < drops.length; i++) {
+        var ch = chars[Math.floor(Math.random() * chars.length)];
+        var y = drops[i] * fontSize;
+        if (y > 0 && y < canvas.height) {
+          ctx.fillStyle = 'rgba(180,200,255,0.95)'; ctx.font = 'bold ' + fontSize + 'px "Space Mono",monospace';
+          ctx.fillText(ch, i * fontSize, y);
+          ctx.fillStyle = 'rgba(91,94,244,0.55)'; ctx.font = fontSize + 'px "Space Mono",monospace';
+          if (drops[i] > 3) ctx.fillText(chars[Math.floor(Math.random()*chars.length)], i * fontSize, y - fontSize * 2);
+        }
+        if (y > canvas.height && Math.random() > 0.975) drops[i] = 0;
+        drops[i] += 0.5;
+      }
+    }
+    setInterval(draw, 45);
+  })();
+
+  // ================================================================
+  // 2. PAGE TRANSITIONS
+  // ================================================================
+  (function() {
+    var overlay = document.getElementById('pageTransitionOverlay');
+    var bar = document.getElementById('transitionBar');
+    if (!overlay) return;
+    if (bar) { setTimeout(function(){bar.style.width='60%';},50); setTimeout(function(){bar.style.width='90%';},250); setTimeout(function(){bar.style.width='100%';},450); }
+    window.addEventListener('load', function() {
+      setTimeout(function() { overlay.style.opacity='0'; overlay.style.visibility='hidden'; setTimeout(function(){overlay.style.display='none';},650); },500);
+    });
+    document.querySelectorAll('a[href]').forEach(function(link) {
+      var href = link.getAttribute('href');
+      if (!href||href.startsWith('#')||href.startsWith('http')||link.hasAttribute('download')) return;
+      if (!href.match(/\.html/)) return;
+      link.addEventListener('click', function(e) {
+        e.preventDefault(); var dest=href;
+        overlay.style.display='flex'; overlay.style.visibility='visible'; overlay.style.opacity='0';
+        if(bar) bar.style.width='0%'; overlay.offsetHeight; overlay.style.opacity='1';
+        if(bar){setTimeout(function(){bar.style.width='70%';},50);setTimeout(function(){bar.style.width='100%';},350);}
+        setTimeout(function(){window.location.href=dest;},550);
+      });
+    });
+  })();
+
+  // ================================================================
+  // 3. TYPEWRITER — page subtitle
+  // ================================================================
+  (function() {
+    var el = document.getElementById('projectsTypewriter');
+    if (!el) return;
+    var fullText = el.getAttribute('data-text') || el.textContent;
+    el.textContent = ''; el.style.borderRight = '2px solid var(--accent)'; el.style.display = 'inline';
+    var i = 0;
+    setTimeout(function type() {
+      if (i <= fullText.length) { el.textContent = fullText.slice(0,i); i++; setTimeout(type, 28+Math.random()*18); }
+      else { var b=true; setInterval(function(){el.style.borderRightColor=b?'var(--accent)':'transparent';b=!b;},530); }
+    }, 800);
+  })();
+
+  // ================================================================
+  // 4. TEXT SCRAMBLE — page heading
+  // ================================================================
+  (function() {
+    var el = document.getElementById('projectsScramble');
+    if (!el) return;
+    var glyphSet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%&!?';
+    function randGlyph(){return glyphSet[Math.floor(Math.random()*glyphSet.length)];}
+    function getTextNodes(root){var nodes=[];root.childNodes.forEach(function(child){if(child.nodeType===3&&child.textContent.trim().length>0)nodes.push({node:child,original:child.textContent});else if(child.nodeType===1&&child.tagName!=='BR')getTextNodes(child).forEach(function(n){nodes.push(n);});});return nodes;}
+    var isRunning=false;
+    function scrambleReveal(){
+      if(isRunning)return;isRunning=true;
+      var targets=getTextNodes(el);var chars=[];
+      targets.forEach(function(t){t.original.split('').forEach(function(ch,i){if(ch.trim()!=='')chars.push({target:t,idx:i,ch:ch});});});
+      var frames=0;
+      function scrambleFrame(){
+        targets.forEach(function(t){t.node.textContent=t.original.split('').map(function(ch){return ch.trim()===''?ch:randGlyph();}).join('');});
+        frames++;
+        if(frames<10){setTimeout(scrambleFrame,55);}
+        else{
+          var resolved=new Array(chars.length).fill(false);
+          function renderState(){targets.forEach(function(t){var nt=t.original.split('');chars.forEach(function(c,ci){if(c.target===t&&!resolved[ci])nt[c.idx]=randGlyph();});t.node.textContent=nt.join('');});}
+          var ci=0;
+          function resolveNext(){if(ci>=chars.length){targets.forEach(function(t){t.node.textContent=t.original;});isRunning=false;return;}resolved[ci]=true;renderState();ci++;setTimeout(resolveNext,42);}
+          resolveNext();
+        }
+      }
+      scrambleFrame();
+    }
+    setTimeout(scrambleReveal,400);
+    el.addEventListener('mouseenter',function(){if(!isRunning)scrambleReveal();});
+  })();
+</script>
+</body>
+</html>
